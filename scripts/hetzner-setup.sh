@@ -23,7 +23,6 @@ ufw --force enable
 
 echo "=== Done ==="
 echo "Server is ready. Next steps:"
-echo "  1. Add Docker context on your local machine:"
-echo "     docker context create hetzner --docker 'host=ssh://root@<hetzner-ip>'"
-echo "  2. Add SSH config entry for 'hetzner' in ~/.ssh/config"
-echo "  3. Run: ./deploy.sh"
+echo "  1. Create ~/musicmixer/.env on this server (incl. REDIS_PASSWORD and REDIS_URL)"
+echo "  2. Copy your Modal token to /root/.modal.toml"
+echo "  3. Set HETZNER_HOST and HETZNER_SSH_KEY GitHub secrets; pushes to main deploy via .github/workflows/deploy.yml"
